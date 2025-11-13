@@ -1,13 +1,36 @@
+---
+import Navbar from '../components/Navbar.astro';
+---
+
 <!doctype html>
-<html lang="en">
+<html lang="es">
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>Medical Amber - Tu Salud Digital</title>
+		<meta name="description" content="Medical Amber es la aplicación móvil que revoluciona la gestión de tu salud. Registra, monitorea y mejora tu bienestar de manera inteligente." />
+		<meta name="keywords" content="medical amber, salud, medicina, app móvil, registro médico, bienestar digital" />
+		<meta name="theme-color" content="#3B82F6" />
+		
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content="website" />
+		<meta property="og:title" content="Medical Amber - Tu Salud Digital" />
+		<meta property="og:description" content="La aplicación móvil que revoluciona la gestión de tu salud" />
+		
+		<!-- Twitter -->
+		<meta property="twitter:card" content="summary_large_image" />
+		<meta property="twitter:title" content="Medical Amber - Tu Salud Digital" />
+		<meta property="twitter:description" content="La aplicación móvil que revoluciona la gestión de tu salud" />
+		
+		<!-- Preload fonts -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 	</head>
 	<body>
+		<Navbar />
 		<slot />
 	</body>
 </html>
@@ -18,5 +41,6 @@
 		margin: 0;
 		width: 100%;
 		height: 100%;
+		font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 	}
 </style>

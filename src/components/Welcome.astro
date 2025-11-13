@@ -1,210 +1,784 @@
 ---
-import astroLogo from '../assets/astro.svg';
-import background from '../assets/background.svg';
 ---
 
-<div id="container">
-	<img id="background" src={background.src} alt="" fetchpriority="high" />
-	<main>
-		<section id="hero">
-			<a href="https://astro.build"
-				><img src={astroLogo.src} width="115" height="48" alt="Astro Homepage" /></a
-			>
-			<h1>
-				To get started, open the <code><pre>src/pages</pre></code> directory in your project.
-			</h1>
-			<section id="links">
-				<a class="button" href="https://docs.astro.build">Read our docs</a>
-				<a href="https://astro.build/chat"
-					>Join our Discord <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 127.14 96.36"
-						><path
-							fill="currentColor"
-							d="M107.7 8.07A105.15 105.15 0 0 0 81.47 0a72.06 72.06 0 0 0-3.36 6.83 97.68 97.68 0 0 0-29.11 0A72.37 72.37 0 0 0 45.64 0a105.89 105.89 0 0 0-26.25 8.09C2.79 32.65-1.71 56.6.54 80.21a105.73 105.73 0 0 0 32.17 16.15 77.7 77.7 0 0 0 6.89-11.11 68.42 68.42 0 0 1-10.85-5.18c.91-.66 1.8-1.34 2.66-2a75.57 75.57 0 0 0 64.32 0c.87.71 1.76 1.39 2.66 2a68.68 68.68 0 0 1-10.87 5.19 77 77 0 0 0 6.89 11.1 105.25 105.25 0 0 0 32.19-16.14c2.64-27.38-4.51-51.11-18.9-72.15ZM42.45 65.69C36.18 65.69 31 60 31 53s5-12.74 11.43-12.74S54 46 53.89 53s-5.05 12.69-11.44 12.69Zm42.24 0C78.41 65.69 73.25 60 73.25 53s5-12.74 11.44-12.74S96.23 46 96.12 53s-5.04 12.69-11.43 12.69Z"
-						></path></svg
-					>
-				</a>
-			</section>
-		</section>
-	</main>
+<!-- Hero Section -->
+id="plataforma"
+<section class="hero-section">
+	<div class="container">
+		<div class="hero-content">
+			<div class="hero-text">
+				<h1 class="hero-title">
+					<span class="brand-name">Medical Amber</span>
+					<br>
+					Tu Salud Digital
+				</h1>
+				<p class="hero-subtitle">
+					La aplicación móvil que revoluciona la gestión de tu salud. 
+					Registra, monitorea y mejora tu bienestar de manera inteligente y sencilla.
+				</p>
+				
+				<!-- Download Buttons -->
+				<div class="download-buttons">
+					<a href="#" class="download-btn ios-btn" onclick="downloadIOS()">
+						<div class="btn-icon">
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+							</svg>
+						</div>
+						<div class="btn-text">
+							<span class="btn-small">Descargar en</span>
+							<span class="btn-large">App Store</span>
+						</div>
+					</a>
+					
+					<a href="#" class="download-btn android-btn" onclick="downloadAndroid()">
+						<div class="btn-icon">
+							<svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+								<path d="M17.523 15.341l-1.445-1.445-3.1 3.1-3.1-3.1-1.445 1.445 3.1 3.1-3.1 3.1 1.445 1.445 3.1-3.1 3.1 3.1 1.445-1.445-3.1-3.1 3.1-3.1z"/>
+								<path d="M7.5 3.5L5 6v14.5c0 .276.224.5.5.5h2.75c.276 0 .5-.224.5-.5L9 6l-1.5-2.5zm8.5-1.5L15 3.5l-1.5 2.5 1.5 2.5L15 9V6l1-1V2l1.5-1z"/>
+								<path d="M9 9v1.5h6V9h-6zm-1.5 2H6.75c-.276 0-.5.224-.5.5v.75h1.75V11z"/>
+								<path d="M18 9v1.75c0 .414-.336.75-.75.75H15.5v-.5h.25V9H18z"/>
+							</svg>
+						</div>
+						<div class="btn-text">
+							<span class="btn-small">Descargar en</span>
+							<span class="btn-large">Google Play</span>
+						</div>
+					</a>
+				</div>
+			</div>
+			
+			<div class="hero-image">
+				<div class="phone-mockup">
+					<div class="phone-frame">
+						<div class="phone-screen">
+							<div class="app-interface">
+								<!-- App Mockup Content -->
+								<div class="status-bar">
+									<span class="time">9:41</span>
+									<span class="battery">🔋100%</span>
+								</div>
+								<div class="app-logo">
+									<div class="logo-icon">🏥</div>
+									<h2>Medical Amber</h2>
+								</div>
+								<div class="mockup-features">
+									<div class="feature-card">
+										<div class="feature-icon">💊</div>
+										<span>Medicamentos</span>
+									</div>
+									<div class="feature-card">
+										<div class="feature-icon">❤️</div>
+										<span>Historial Clinico </span>
+									</div>
+									<div class="feature-card">
+										<div class="feature-icon">📊</div>
+										<span>Estadísticas</span>
+									</div>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
 
-	<a href="https://astro.build/blog/astro-5/" id="news" class="box">
-		<svg width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg"
-			><path
-				d="M24.667 12c1.333 1.414 2 3.192 2 5.334 0 4.62-4.934 5.7-7.334 12C18.444 28.567 18 27.456 18 26c0-4.642 6.667-7.053 6.667-14Zm-5.334-5.333c1.6 1.65 2.4 3.43 2.4 5.333 0 6.602-8.06 7.59-6.4 17.334C13.111 27.787 12 25.564 12 22.666c0-4.434 7.333-8 7.333-16Zm-6-5.333C15.111 3.555 16 5.556 16 7.333c0 8.333-11.333 10.962-5.333 22-3.488-.774-6-4-6-8 0-8.667 8.666-10 8.666-20Z"
-				fill="#111827"></path></svg
-		>
-		<h2>What's New in Astro 5.0?</h2>
-		<p>
-			From content layers to server islands, click to learn more about the new features and
-			improvements in Astro 5.0
-		</p>
-	</a>
-</div>
+<!-- Features Section -->
+id="asistencia"
+<section class="features-section">
+	<div class="container">
+		<div class="section-header">
+			<h2>¿Qué hace Medical Amber?</h2>
+			<p>Una solución integral para el cuidado de tu salud, diseñada para simplificar la gestión médica digital.</p>
+		</div>
+		
+		<div class="features-grid">
+			<div class="feature-item">
+				<div class="feature-icon">
+					<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+					</svg>
+				</div>
+				<h3>Monitoreo de Salud</h3>
+				<p>Registra y monitorea tus signos vitales, síntomas y medicación de forma sencilla y segura.</p>
+			</div>
+			
+			<div class="feature-item">
+				<div class="feature-icon">
+					<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+						<circle cx="9" cy="7" r="4"></circle>
+						<path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+						<path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+					</svg>
+				</div>
+				<h3>Conexión Médica</h3>
+				<p>Conecta con profesionales de la salud y comparte tu información médica cuando lo necesites.</p>
+			</div>
+			
+			<div class="feature-item">
+				<div class="feature-icon">
+					<svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+						<polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+					</svg>
+				</div>
+				<h3>Análisis Inteligente</h3>
+				<p>Visualiza tendencias de tu salud con gráficos inteligentes y recibe recomendaciones personalizadas.</p>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Problem & Solution Section -->
+id="documentacion"
+<section class="problem-solution-section">
+	<div class="container">
+		<div class="problem-content">
+			<h2>¿Qué problema resuelve?</h2>
+			<div class="problem-item">
+				<div class="problem-icon">❌</div>
+				<div>
+					<h3>Salud Desorganizada</h3>
+					<p>Perder información médica importante, medicamentos olvidados, y falta de seguimiento médico.</p>
+				</div>
+			</div>
+			<div class="problem-item">
+				<div class="problem-icon">❌</div>
+				<div>
+					<h3>Comunicación Difícil</h3>
+					<p>Dificultad para comunicarse efectivamente con profesionales de la salud.</p>
+				</div>
+			</div>
+			<div class="problem-item">
+				<div class="problem-icon">❌</div>
+				<div>
+					<h3>Falta de Control</h3>
+					<p>No tener un registro completo de tu historial de salud en un solo lugar.</p>
+				</div>
+			</div>
+		</div>
+		
+		<div class="solution-content">
+			<h2>Nuestra Solución</h2>
+			<div class="solution-item">
+				<div class="solution-icon">✅</div>
+				<div>
+					<h3>Organización Total</h3>
+					<p>Todo tu historial médico, medicamentos y citas en una sola aplicación segura.</p>
+				</div>
+			</div>
+			<div class="solution-item">
+				<div class="solution-icon">✅</div>
+				<div>
+					<h3>Comunicación Eficaz</h3>
+					<p>Comparte tu información médica fácilmente con médicos y especialistas.</p>
+				</div>
+			</div>
+			<div class="solution-item">
+				<div class="solution-icon">✅</div>
+				<div>
+					<h3>Control Completo</h3>
+					<p>Toma el control de tu salud con seguimiento detallado y análisis inteligente.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- Final CTA Section -->
+id="sobre-nosotros"
+<section class="final-cta-section">
+	<div class="container">
+		<div class="cta-content">
+			<h2>Comienza tu Transformación Digital</h2>
+			<p>Descarga Medical Amber hoy y da el primer paso hacia un cuidado de salud más inteligente y organizado.</p>
+			<div class="download-buttons-large">
+				<a href="#" class="download-btn-large ios-btn" onclick="downloadIOS()">
+					<div class="btn-icon">
+						<svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+							<path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+						</svg>
+					</div>
+					<div class="btn-text">
+						<span class="btn-small">Disponible en</span>
+						<span class="btn-large">App Store</span>
+					</div>
+				</a>
+				
+				<a href="#" class="download-btn-large android-btn" onclick="downloadAndroid()">
+					<div class="btn-icon">
+						<svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor">
+							<path d="M17.523 15.341l-1.445-1.445-3.1 3.1-3.1-3.1-1.445 1.445 3.1 3.1-3.1 3.1 1.445 1.445 3.1-3.1 3.1 3.1 1.445-1.445-3.1-3.1 3.1-3.1z"/>
+							<path d="M7.5 3.5L5 6v14.5c0 .276.224.5.5.5h2.75c.276 0 .5-.224.5-.5L9 6l-1.5-2.5zm8.5-1.5L15 3.5l-1.5 2.5 1.5 2.5L15 9V6l1-1V2l1.5-1z"/>
+							<path d="M9 9v1.5h6V9h-6zm-1.5 2H6.75c-.276 0-.5.224-.5.5v.75h1.75V11z"/>
+							<path d="M18 9v1.75c0 .414-.336.75-.75.75H15.5v-.5h.25V9H18z"/>
+						</svg>
+					</div>
+					<div class="btn-text">
+						<span class="btn-small">Disponible en</span>
+						<span class="btn-large">Google Play</span>
+					</div>
+				</a>
+			</div>
+		</div>
+	</div>
+</section>
+
+<!-- JavaScript Functions -->
+<script>
+	function downloadIOS() {
+		// Replace with actual App Store link
+		window.open('https://apps.apple.com/app/medical-amber', '_blank');
+	}
+	
+	function downloadAndroid() {
+		// Replace with actual Google Play link
+		window.open('https://play.google.com/store/apps/details?id=com.medicalamber', '_blank');
+	}
+</script>
 
 <style>
-	#background {
-		position: fixed;
-		top: 0;
-		left: 0;
-		width: 100%;
-		height: 100%;
-		z-index: -1;
-		filter: blur(100px);
+	/* Reset and Base Styles */
+	* {
+		margin: 0;
+		padding: 0;
+		box-sizing: border-box;
 	}
-
-	#container {
-		font-family: Inter, Roboto, 'Helvetica Neue', 'Arial Nova', 'Nimbus Sans', Arial, sans-serif;
-		height: 100%;
+	
+	.container {
+		max-width: 1200px;
+		margin: 0 auto;
+		padding: 0 1rem;
 	}
-
-	main {
-		height: 100%;
-		display: flex;
-		justify-content: center;
-	}
-
-	#hero {
-		display: flex;
-		align-items: start;
-		flex-direction: column;
-		justify-content: center;
-		padding: 16px;
-	}
-
-	h1 {
-		font-size: 22px;
-		margin-top: 0.25em;
-	}
-
-	#links {
-		display: flex;
-		gap: 16px;
-	}
-
-	#links a {
+	
+	/* Hero Section */
+	.hero-section {
+		padding-top: 70px;
+		background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+		min-height: 100vh;
 		display: flex;
 		align-items: center;
-		padding: 10px 12px;
-		color: #111827;
-		text-decoration: none;
-		transition: color 0.2s;
+		padding: 2rem 0;
+		position: relative;
+		overflow: hidden;
 	}
-
-	#links a:hover {
-		color: rgb(78, 80, 86);
+	
+	.hero-section::before {
+		content: '';
+		position: absolute;
+		top: 0;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="1" fill="white" opacity="0.1"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+		pointer-events: none;
 	}
-
-	#links a svg {
-		height: 1em;
-		margin-left: 8px;
+	
+	.hero-content {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 4rem;
+		align-items: center;
+		position: relative;
+		z-index: 1;
 	}
-
-	#links a.button {
-		color: white;
-		background: linear-gradient(83.21deg, #3245ff 0%, #bc52ee 100%);
-		box-shadow:
-			inset 0 0 0 1px rgba(255, 255, 255, 0.12),
-			inset 0 -2px 0 rgba(0, 0, 0, 0.24);
-		border-radius: 10px;
-	}
-
-	#links a.button:hover {
-		color: rgb(230, 230, 230);
-		box-shadow: none;
-	}
-
-	pre {
-		font-family:
-			ui-monospace, 'Cascadia Code', 'Source Code Pro', Menlo, Consolas, 'DejaVu Sans Mono',
-			monospace;
-		font-weight: normal;
-		background: linear-gradient(14deg, #d83333 0%, #f041ff 100%);
+	
+	.brand-name {
+		background: linear-gradient(45deg, #ffd700, #ffed4e);
 		-webkit-background-clip: text;
 		-webkit-text-fill-color: transparent;
 		background-clip: text;
-		margin: 0;
+		font-weight: 700;
 	}
-
-	h2 {
-		margin: 0 0 1em;
-		font-weight: normal;
-		color: #111827;
-		font-size: 20px;
+	
+	.hero-title {
+		font-size: clamp(2.5rem, 5vw, 4rem);
+		font-weight: 700;
+		line-height: 1.1;
+		color: white;
+		margin-bottom: 1.5rem;
+		animation: fadeInUp 0.8s ease-out;
 	}
-
-	p {
-		color: #4b5563;
-		font-size: 16px;
-		line-height: 24px;
-		letter-spacing: -0.006em;
-		margin: 0;
+	
+	.hero-subtitle {
+		font-size: 1.25rem;
+		color: rgba(255, 255, 255, 0.9);
+		line-height: 1.6;
+		margin-bottom: 2.5rem;
+		animation: fadeInUp 0.8s ease-out 0.2s both;
 	}
-
-	code {
-		display: inline-block;
-		background:
-			linear-gradient(66.77deg, #f3cddd 0%, #f5cee7 100%) padding-box,
-			linear-gradient(155deg, #d83333 0%, #f041ff 18%, #f5cee7 45%) border-box;
-		border-radius: 8px;
-		border: 1px solid transparent;
-		padding: 6px 8px;
+	
+	/* Download Buttons */
+	.download-buttons {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+		animation: fadeInUp 0.8s ease-out 0.4s both;
 	}
-
-	.box {
-		padding: 16px;
-		background: rgba(255, 255, 255, 1);
+	
+	.download-btn {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		background: rgba(255, 255, 255, 0.1);
+		backdrop-filter: blur(10px);
+		border: 2px solid rgba(255, 255, 255, 0.2);
 		border-radius: 16px;
-		border: 1px solid white;
-	}
-
-	#news {
-		position: absolute;
-		bottom: 16px;
-		right: 16px;
-		max-width: 300px;
+		padding: 1rem 1.5rem;
 		text-decoration: none;
-		transition: background 0.2s;
-		backdrop-filter: blur(50px);
+		color: white;
+		transition: all 0.3s ease;
+		min-width: 280px;
 	}
-
-	#news:hover {
-		background: rgba(255, 255, 255, 0.55);
+	
+	.download-btn:hover {
+		background: rgba(255, 255, 255, 0.2);
+		border-color: rgba(255, 255, 255, 0.3);
+		transform: translateY(-2px);
+		box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 	}
-
-	@media screen and (max-height: 368px) {
-		#news {
-			display: none;
+	
+	.btn-text {
+		display: flex;
+		flex-direction: column;
+	}
+	
+	.btn-small {
+		font-size: 0.875rem;
+		opacity: 0.8;
+	}
+	
+	.btn-large {
+		font-size: 1.125rem;
+		font-weight: 600;
+	}
+	
+	.btn-icon {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 48px;
+		height: 48px;
+		background: rgba(255, 255, 255, 0.1);
+		border-radius: 12px;
+	}
+	
+	/* Phone Mockup */
+	.phone-mockup {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		animation: fadeInRight 0.8s ease-out 0.6s both;
+	}
+	
+	.phone-frame {
+		width: 280px;
+		height: 560px;
+		background: linear-gradient(145deg, #2d3748, #1a202c);
+		border-radius: 35px;
+		padding: 20px;
+		box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+		position: relative;
+	}
+	
+	.phone-frame::before {
+		content: '';
+		position: absolute;
+		top: 10px;
+		left: 50%;
+		transform: translateX(-50%);
+		width: 140px;
+		height: 6px;
+		background: #2d3748;
+		border-radius: 3px;
+	}
+	
+	.phone-screen {
+		width: 100%;
+		height: 100%;
+		background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+		border-radius: 25px;
+		overflow: hidden;
+		position: relative;
+	}
+	
+	.app-interface {
+		height: 100%;
+		display: flex;
+		flex-direction: column;
+		color: white;
+		padding: 2rem 1.5rem;
+	}
+	
+	.status-bar {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		font-size: 0.75rem;
+		margin-bottom: 1.5rem;
+		font-weight: 600;
+	}
+	
+	.app-logo {
+		text-align: center;
+		margin-bottom: 2rem;
+	}
+	
+	.logo-icon {
+		font-size: 3rem;
+		margin-bottom: 0.5rem;
+	}
+	
+	.app-logo h2 {
+		font-size: 1.25rem;
+		font-weight: 600;
+	}
+	
+	.mockup-features {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+	
+	.feature-card {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		background: rgba(255, 255, 255, 0.1);
+		backdrop-filter: blur(10px);
+		border-radius: 12px;
+		padding: 1rem;
+	}
+	
+	.feature-icon {
+		font-size: 1.5rem;
+	}
+	
+	.feature-card span {
+		font-weight: 500;
+	}
+	
+	/* Features Section */
+	.features-section {
+		padding: 6rem 0;
+		background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+	}
+	
+	.section-header {
+		text-align: center;
+		margin-bottom: 4rem;
+	}
+	
+	.section-header h2 {
+		font-size: 2.5rem;
+		font-weight: 700;
+		color: #1a202c;
+		margin-bottom: 1rem;
+	}
+	
+	.section-header p {
+		font-size: 1.125rem;
+		color: #4a5568;
+		max-width: 600px;
+		margin: 0 auto;
+		line-height: 1.6;
+	}
+	
+	.features-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 2rem;
+	}
+	
+	.feature-item {
+		text-align: center;
+		padding: 2rem;
+		background: white;
+		border-radius: 20px;
+		box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+		transition: transform 0.3s ease, box-shadow 0.3s ease;
+	}
+	
+	.feature-item:hover {
+		transform: translateY(-5px);
+		box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+	}
+	
+	.feature-icon {
+		width: 80px;
+		height: 80px;
+		margin: 0 auto 1.5rem;
+		background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+		border-radius: 50%;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		color: white;
+	}
+	
+	.feature-item h3 {
+		font-size: 1.5rem;
+		font-weight: 600;
+		color: #1a202c;
+		margin-bottom: 1rem;
+	}
+	
+	.feature-item p {
+		color: #4a5568;
+		line-height: 1.6;
+	}
+	
+	/* Problem & Solution Section */
+	.problem-solution-section {
+		padding: 6rem 0;
+		background: white;
+	}
+	
+	.problem-solution-section .container {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 4rem;
+	}
+	
+	.problem-content h2,
+	.solution-content h2 {
+		font-size: 2rem;
+		font-weight: 700;
+		margin-bottom: 2rem;
+		color: #1a202c;
+	}
+	
+	.problem-item,
+	.solution-item {
+		display: flex;
+		gap: 1rem;
+		margin-bottom: 2rem;
+		padding: 1.5rem;
+		border-radius: 12px;
+	}
+	
+	.problem-item {
+		background: #fef2f2;
+	}
+	
+	.solution-item {
+		background: #f0fdf4;
+	}
+	
+	.problem-icon,
+	.solution-icon {
+		font-size: 1.5rem;
+		flex-shrink: 0;
+	}
+	
+	.problem-item h3,
+	.solution-item h3 {
+		font-size: 1.125rem;
+		font-weight: 600;
+		margin-bottom: 0.5rem;
+		color: #1a202c;
+	}
+	
+	.problem-item p,
+	.solution-item p {
+		color: #4a5568;
+		line-height: 1.6;
+	}
+	
+	/* Final CTA Section */
+	.final-cta-section {
+		padding: 6rem 0;
+		background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+		text-align: center;
+	}
+	
+	.cta-content h2 {
+		font-size: 2.5rem;
+		font-weight: 700;
+		color: white;
+		margin-bottom: 1rem;
+	}
+	
+	.cta-content p {
+		font-size: 1.25rem;
+		color: rgba(255, 255, 255, 0.9);
+		margin-bottom: 3rem;
+		max-width: 600px;
+		margin-left: auto;
+		margin-right: auto;
+		line-height: 1.6;
+	}
+	
+	.download-buttons-large {
+		display: flex;
+		justify-content: center;
+		gap: 1.5rem;
+		flex-wrap: wrap;
+	}
+	
+	.download-btn-large {
+		display: flex;
+		align-items: center;
+		gap: 1rem;
+		background: rgba(255, 255, 255, 0.1);
+		backdrop-filter: blur(10px);
+		border: 2px solid rgba(255, 255, 255, 0.2);
+		border-radius: 20px;
+		padding: 1.5rem 2rem;
+		text-decoration: none;
+		color: white;
+		transition: all 0.3s ease;
+		min-width: 320px;
+	}
+	
+	.download-btn-large:hover {
+		background: rgba(255, 255, 255, 0.2);
+		border-color: rgba(255, 255, 255, 0.3);
+		transform: translateY(-3px);
+		box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+	}
+	
+	/* Animations */
+	@keyframes fadeInUp {
+		from {
+			opacity: 0;
+			transform: translateY(30px);
+		}
+		to {
+			opacity: 1;
+			transform: translateY(0);
 		}
 	}
-
-	@media screen and (max-width: 768px) {
-		#container {
-			display: flex;
+	
+	@keyframes fadeInRight {
+		from {
+			opacity: 0;
+			transform: translateX(30px);
+		}
+		to {
+			opacity: 1;
+			transform: translateX(0);
+		}
+	}
+	
+	/* Responsive Design */
+	@media (max-width: 1024px) {
+		.hero-content {
+			grid-template-columns: 1fr;
+			gap: 3rem;
+			text-align: center;
+		}
+		
+		.problem-solution-section .container {
+			grid-template-columns: 1fr;
+			gap: 3rem;
+		}
+		
+		.phone-mockup {
+			order: -1;
+		}
+		
+		.phone-frame {
+			width: 240px;
+			height: 480px;
+		}
+	}
+	
+	@media (max-width: 768px) {
+		.hero-section {
+			min-height: auto;
+			padding: 3rem 0;
+		}
+		
+		.hero-content {
+			gap: 2rem;
+		}
+		
+		.hero-title {
+			font-size: 2.5rem;
+		}
+		
+		.hero-subtitle {
+			font-size: 1.125rem;
+		}
+		
+		.download-buttons {
+			align-items: center;
+		}
+		
+		.download-btn {
+			min-width: 260px;
+		}
+		
+		.features-section,
+		.problem-solution-section,
+		.final-cta-section {
+			padding: 4rem 0;
+		}
+		
+		.section-header h2 {
+			font-size: 2rem;
+		}
+		
+		.features-grid {
+			grid-template-columns: 1fr;
+		}
+		
+		.problem-content h2,
+		.solution-content h2 {
+			font-size: 1.75rem;
+		}
+		
+		.cta-content h2 {
+			font-size: 2rem;
+		}
+		
+		.cta-content p {
+			font-size: 1.125rem;
+		}
+		
+		.download-buttons-large {
 			flex-direction: column;
+			align-items: center;
 		}
-
-		#hero {
-			display: block;
-			padding-top: 10%;
+		
+		.download-btn-large {
+			min-width: 280px;
 		}
-
-		#links {
-			flex-wrap: wrap;
+	}
+	
+	@media (max-width: 480px) {
+		.container {
+			padding: 0 1rem;
 		}
-
-		#links a.button {
-			padding: 14px 18px;
+		
+		.hero-title {
+			font-size: 2rem;
 		}
-
-		#news {
-			right: 16px;
-			left: 16px;
-			bottom: 2.5rem;
-			max-width: 100%;
+		
+		.hero-subtitle {
+			font-size: 1rem;
 		}
-
-		h1 {
-			line-height: 1.5;
+		
+		.download-btn {
+			min-width: 240px;
+			padding: 0.875rem 1.25rem;
+		}
+		
+		.phone-frame {
+			width: 200px;
+			height: 400px;
+			padding: 15px;
+		}
+		
+		.section-header h2 {
+			font-size: 1.75rem;
+		}
+		
+		.cta-content h2 {
+			font-size: 1.75rem;
 		}
 	}
 </style>
